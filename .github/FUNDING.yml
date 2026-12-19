@@ -1,0 +1,5 @@
+# Replace placeholders before publishing. Max 4 custom URLs.
+custom:
+  - "https://example.com/replace-with-full-edition-store-link"
+# Solana donation address (public address only, never seed phrase):
+# 4mCCqZq3QA4UF8QzxmGt1H8k81APuf51r3vhHHuh7QAM
