@@ -26,11 +26,17 @@ views, a one-to-six repurposing matrix, a bilingual hook/title library,
 a monthly income dashboard, fee tracking, an incident response playbook,
 a bounty evaluation worksheet, and submission templates.
 
-Buy the Full edition here: <!-- REPLACE_WITH_STORE_LINK -->
-`https://example.com/replace-with-full-edition-store-link`
+**Buy the Full edition — 19 USDC on Solana, direct payment, no
+middleman, no platform fees.** See [`PURCHASE.md`](PURCHASE.md) for
+the 3-step process: send 19 USDC to the seller address below, open an
+order issue with your transaction signature, and the Full edition zip
+is delivered to you after on-chain verification (usually within 24h).
 
-Payment is USDC on Solana via the store checkout. You will never be
-asked for a seed phrase or private key — anyone who asks is a scammer.
+- Seller Solana address (USDC): `4mCCqZq3QA4UF8QzxmGt1H8k81APuf51r3vhHHuh7QAM`
+
+You will never be asked for a seed phrase or private key — anyone who
+asks is a scammer. Always verify the address character by character
+against this README before sending.
 
 ## Support / donations
 
@@ -63,7 +69,7 @@ If the free Lite kit saved you time, you can support development:
   双语使用指南，先读 `lite/05-user-guide.md`。
 - **完整版（$19）**：新增赞助方评分、结算/KYC 追踪、截止日视图、
   一稿多发矩阵、钩子库、月度仪表盘、费用追踪、事故响应手册、
-  赏金评估表与提交模板。购买链接见上方英文区（Solana USDC 结算）。
+  赏金评估表与提交模板。购买方式见上方英文区与 PURCHASE.md（19 USDC 直付 Solana 地址，链上核对后交付）。
 - **诚实说明**：不保证中赏金或赚钱；不构成财务、税务或法律建议；
   本产品由 AI 辅助制作，经人工卖家审核，示例行非真实收入；
   仅限个人使用，禁止转售再分发。我们永远不会索要助记词或私钥。
