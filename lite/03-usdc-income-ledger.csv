@@ -1,0 +1,4 @@
+ID,Date 日期 (YYYY-MM-DD),Source 来源,Category 类别,Token 币种,Amount Received 收到数量,Fiat Currency 法币,Fiat Value 法币估值,Fees 费用,Net Fiat Value 净法币估值,Wallet/Exchange 钱包/交易所,Tx Hash / Reference 交易哈希/凭证,Tax Note 税务备注,Notes 备注
+L-001,2026-12-28,[Example 示例] Translation bounty payout 翻译赏金,Bounty 赏金,USDC,300,USD,300,1.50,=H2-I2,Solana wallet (public address only 仅公开地址),example-tx-hash-replace-me,Record fair value on receipt 记录收到时公允价值,Example row — not real income 示例行，非真实收入
+L-002,2027-01-05,[Example 示例] Digital product sale 数字产品销售,Product 产品,USDC,19,USD,19,1.90,=H3-I3,Storefront payout 店面结算,example-order-id,Keep order record 保留订单记录,Example row 示例行
+L-003,2027-01-12,[Example 示例] Content bounty prize 内容赏金,Content 内容,USDC,150,USD,150,0,=H4-I4,Solana wallet (public address only 仅公开地址),example-tx-hash-replace-me,Save sponsor rules link 保存赞助方规则链接,Example row 示例行
